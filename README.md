@@ -12,7 +12,7 @@
   <a href="https://www.python.org/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=python"><img src="https://img.shields.io/badge/Python-3.11%2B-25252d?style=flat-square&amp;labelColor=111114" alt="Python: 3.11+"></a>
   <a href="https://www.twilio.com/docs/voice?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=twilio"><img src="https://img.shields.io/badge/Voice-Twilio-25252d?style=flat-square&amp;labelColor=111114" alt="Voice: Twilio"></a>
   <a href="https://github.com/jbrazy480/ai-cold-calling-agent/blob/main/coldcaller/bridge.py?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=realtime"><img src="https://img.shields.io/badge/AI-OpenAI%20Realtime-25252d?style=flat-square&amp;labelColor=111114" alt="AI: OpenAI Realtime"></a>
-  <a href="https://www.skool.com/evolving-ai-hub?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=community"><img src="https://img.shields.io/badge/Community-Evolving%20AI%20Hub-7c7cf0?style=flat-square&amp;labelColor=111114" alt="Community: Evolving AI Hub"></a>
+  <a href="https://www.skool.com/evolving-ai-hub?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=community"><img src="https://img.shields.io/badge/Community-Evolving%20AI%20Hub-7c7cf0?style=flat-square&amp;labelColor=111114" alt="Community: AI Business OS"></a>
   <a href="https://rizzdial.com/booked?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=done-for-you"><img src="https://img.shields.io/badge/Done%20for%20you-RizzDial-25252d?style=flat-square&amp;labelColor=111114" alt="Done for you: RizzDial"></a>
 </p>
 
@@ -23,7 +23,7 @@
   <br><a href="https://beamtexting.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=ai-cold-calling-agent&amp;utm_content=beam">Text our team to try it</a> with Beam
 </p>
 
-<p align="center">Build with help in James Hill's free Evolving AI Hub community, have the team set up AI calling on RizzDial, or explore free resources.</p>
+<p align="center">Build with help in James Hill's free AI Business OS community, have the team set up AI calling on RizzDial, or explore free resources.</p>
 
 <p align="center">
   <a href="#get-results-in-15-minutes">Get results in 15 minutes</a> · <a href="#recommended-run-it-on-rizzdial--beam">Recommended platforms</a> · <a href="#demo">Watch the demo</a> · <a href="#quickstart">Run it locally</a> · <a href="#how-it-works">How it works</a> · <a href="#configuration">Configuration</a> · <a href="#faq">FAQ</a>
@@ -309,7 +309,7 @@ The included state and scheduler assume one host, one server worker, and one dia
 
 ### How do I get help?
 
-[Join the Evolving AI Hub, James Hill's free Skool community](https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=ai-cold-calling-agent&utm_content=community) to ask questions and discuss your build. For help setting up AI calling on RizzDial, [book a call](https://rizzdial.com/booked?utm_source=github&utm_medium=readme&utm_campaign=ai-cold-calling-agent&utm_content=done-for-you).
+[Join the AI Business OS, James Hill's free Skool community](https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=ai-cold-calling-agent&utm_content=community) to ask questions and discuss your build. For help setting up AI calling on RizzDial, [book a call](https://rizzdial.com/booked?utm_source=github&utm_medium=readme&utm_campaign=ai-cold-calling-agent&utm_content=done-for-you).
 
 ---
 
